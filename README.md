@@ -24,16 +24,16 @@ The analysis was completed using **Microsoft Excel and Power BI**. The interacti
 ## Dashboard Preview
 
 ### Customer Overview
-![Customer Overview](04_Dashboard/Screenshots/Customer_Overview.png)
+![Customer Overview]("C:\Users\hp\OneDrive\Documents\Online Program\M4ACE-Data Analysis\PowerBI\Project\1-Customer Overview.png")
 
 ### Customer Segments
-![Customer Segments](04_Dashboard/Screenshots/Customer_Segments.png)
+![Customer Segments]("C:\Users\hp\OneDrive\Documents\Online Program\M4ACE-Data Analysis\PowerBI\Project\2-Customer Segments.png")
 
 ### Customer Spending
-![Customer Spending](04_Dashboard/Screenshots/Customer_Spending.png)
+![Customer Spending]("C:\Users\hp\OneDrive\Documents\Online Program\M4ACE-Data Analysis\PowerBI\Project\3-Customer Spending.png")
 
 ### Product and Shopping Channels
-![Product and Shopping Channels](04_Dashboard/Screenshots/Product_and_Shopping_Channels.png)
+![Product and Shopping Channels]("C:\Users\hp\OneDrive\Documents\Online Program\M4ACE-Data Analysis\PowerBI\Project\4-Product & Shopping Channels.png")
 
 ## Key Findings
 
